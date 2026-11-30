@@ -144,8 +144,26 @@ const siteJsonLd = {
     .cursor{animation:none}
   }
 
+  /* Announcement bar: free venue offer, pinned above the nav. Brand green so it
+     reads as a deliberate banner, not a system alert; the nav sits just below it. */
+  .announce{
+    position:fixed; top:0; left:0; right:0; z-index:70; height:var(--announce-h);
+    display:flex; align-items:center; justify-content:center; gap:1em;
+    background:var(--ember); color:#F4F1EA; text-decoration:none;
+    font-family:"IBM Plex Mono",monospace; font-size:var(--mono-sm);
+    letter-spacing:var(--track-sm); text-transform:uppercase; white-space:nowrap;
+    padding:0 16px; transition:background .3s var(--ease);
+  }
+  .announce:hover{background:var(--ember-deep)}
+  .announce .announce-cta{text-decoration:underline; text-underline-offset:3px; font-weight:600}
+  .announce .an-short{display:none}
+  @media(max-width:560px){
+    .announce{font-size:var(--mono-xs); letter-spacing:var(--track-xs); gap:.7em}
+    .announce .an-full{display:none} .announce .an-short{display:inline}
+  }
+
   header.nav{
-    position:fixed; top:0; left:0; right:0; z-index:60;
+    position:fixed; top:var(--announce-h); left:0; right:0; z-index:60;
     display:flex; align-items:center; justify-content:space-between;
     padding:var(--nav-y) var(--pad);
     transition:background .5s var(--ease), border-color .5s, padding .4s;

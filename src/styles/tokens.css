@@ -58,6 +58,7 @@
   --hero-y-bottom: var(--space-9);
   --rule: 1px solid color-mix(in srgb, currentColor 22%, transparent);
   --radius: 2px;
+  --announce-h: 40px;
 
   /* Micro-type scale. Every uppercase mono label on the page is one of these
      three steps — before this there were ten sizes and eight tracking values
