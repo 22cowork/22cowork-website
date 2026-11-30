@@ -150,15 +150,15 @@ const siteJsonLd = {
     position:fixed; top:0; left:0; right:0; z-index:70; height:var(--announce-h);
     display:flex; align-items:center; justify-content:center; gap:1em;
     background:var(--ember); color:#F4F1EA; text-decoration:none;
-    font-family:"IBM Plex Mono",monospace; font-size:var(--mono-sm);
-    letter-spacing:var(--track-sm); text-transform:uppercase; white-space:nowrap;
+    font-family:"IBM Plex Mono",monospace; font-size:.84rem; font-weight:600;
+    letter-spacing:.07em; text-transform:uppercase; white-space:nowrap;
     padding:0 16px; transition:background .3s var(--ease);
   }
   .announce:hover{background:var(--ember-deep)}
-  .announce .announce-cta{text-decoration:underline; text-underline-offset:3px; font-weight:600}
+  .announce .announce-cta{text-decoration:underline; text-underline-offset:3px; font-weight:700}
   .announce .an-short{display:none}
   @media(max-width:560px){
-    .announce{font-size:var(--mono-xs); letter-spacing:var(--track-xs); gap:.7em}
+    .announce{font-size:.72rem; letter-spacing:.05em; gap:.7em}
     .announce .an-full{display:none} .announce .an-short{display:inline}
   }
 
