@@ -1,0 +1,170 @@
+---
+import LandingLayout from "../layouts/LandingLayout.astro";
+import reviews from "../data/reviews.json";
+---
+<LandingLayout
+  title="Record Your Podcast Near Lisbon, Studio in Setúbal | 22cowork"
+  description="A soundproofed podcast studio 35 minutes from Lisboa, booked by the hour. Grab the free Podcast Launch Kit and claim your first session at 22cowork in Setúbal."
+  slug="record-your-podcast"
+  ogImg="/assets/podcast-studio.jpg"
+>
+  <!-- HERO -->
+  <section class="lp-hero">
+    <div class="wrap">
+      <div class="grid">
+        <div>
+          <span class="mono label lp-eyebrow">Podcast studio · Setúbal</span>
+          <h1>Record a podcast people <em>actually finish.</em></h1>
+          <p class="sub">A soundproofed studio with the light, the mics and the quiet already sorted, 35 minutes from Lisboa. Grab the free Podcast Launch Kit, then claim your first session.</p>
+          <ul class="lp-ticks">
+            <li>Soundproofed, acoustically treated room, no echo, no street</li>
+            <li>Lit for video, with mics and a recording setup ready to go</li>
+            <li>Free Podcast Launch Kit, and a free 30-minute taster session</li>
+            <li>Book by the hour, no membership needed, free parking</li>
+          </ul>
+        </div>
+
+        <form class="lp-form" id="form" data-lead
+              data-success="Check your inbox, your Podcast Launch Kit is on its way. ✓">
+          <input type="hidden" name="source" value="Podcast landing (record-your-podcast)" />
+          <input type="hidden" name="offer" value="Podcast Launch Kit + free taster session" />
+          <p class="fh">Get the free Podcast Launch Kit</p>
+          <p class="fsub">The checklist, gear and first-season plan we'd give a friend. We'll send it straight over.</p>
+          <div class="f2">
+            <div class="field"><label>First name</label><input type="text" name="name" placeholder="Your name" required /></div>
+            <div class="field"><label>Phone</label><input type="tel" name="phone" placeholder="+351 …" required /></div>
+          </div>
+          <div class="field"><label>Email</label><input type="email" name="email" placeholder="you@email.com" required /></div>
+          <div class="field">
+            <label>What are you recording?</label>
+            <select name="interest" aria-label="What are you recording?">
+              <option>An interview podcast</option>
+              <option>A solo podcast</option>
+              <option>Video / YouTube</option>
+              <option>Courses / content</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <label class="consent">
+            <input type="checkbox" name="consent" required />
+            <span>I agree to be contacted by 22cowork about the studio and its offers, and I've read the <a href="https://www.22cowork.pt/privacy" target="_blank" rel="noopener">Privacy Policy</a>.</span>
+          </label>
+          <button type="submit" class="btn btn-gold">Send me the kit →</button>
+          <p class="form-status"></p>
+          <div class="lp-download">
+            <a href="/guides/podcast-launch-kit.pdf" class="btn btn-gold" download>Download the Podcast Launch Kit →</a>
+            <a href="/#reserve" class="dl-alt">Or book your first session now →</a>
+          </div>
+          <p class="form-note">Free kit · Free taster session · No obligation</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROOF -->
+  <div class="lp-proof">
+    <div class="wrap">
+      <div class="in">
+        <span class="stars">★★★★★</span>
+        <span class="txt">{reviews.rating} on Google · {reviews.count} reviews</span>
+        <span class="txt">Soundproofed studio</span>
+        <span class="txt">Lit for video</span>
+        <span class="txt">35 min from Lisboa</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHAT YOU GET -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono label lp-eyebrow">What the room gives you</span>
+        <h2>A studio that does one job, properly.</h2>
+        <p>No spare bedroom, no echo, no fighting your setup. Walk in, sit down, record something you're proud to publish.</p>
+      </div>
+      <div class="ben-grid">
+        <div class="ben">
+          <span class="n">01</span>
+          <h3>Silence you can hear</h3>
+          <p>Soundproofed and acoustically treated, so there's no street, no hum and no echo under your voice. The part no microphone can fix for you.</p>
+        </div>
+        <div class="ben">
+          <span class="n">02</span>
+          <h3>Clips that look the part</h3>
+          <p>Controlled studio lighting built for video, so the thumbnail and the short earn the click instead of getting scrolled past.</p>
+        </div>
+        <div class="ben">
+          <span class="n">03</span>
+          <h3>Gear already set up</h3>
+          <p>Microphones, a recording setup and a table that seats a real conversation. Bring your own kit if you prefer, there's room and power.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE KIT -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono label lp-eyebrow">Inside the free kit</span>
+        <h2>The Podcast Launch Kit.</h2>
+        <p>A short, no-fluff guide to getting a podcast off the ground, from someone who runs the room creators record in.</p>
+      </div>
+      <div class="ben-grid">
+        <div class="ben">
+          <span class="n">A</span>
+          <h3>The pre-record checklist</h3>
+          <p>Everything to settle before you press record, so your first session isn't your worst one.</p>
+        </div>
+        <div class="ben">
+          <span class="n">B</span>
+          <h3>Gear, without overspending</h3>
+          <p>What actually matters for clean audio and video, and what you can safely ignore at the start.</p>
+        </div>
+        <div class="ben">
+          <span class="n">C</span>
+          <h3>Your first season plan</h3>
+          <p>A simple structure for episodes, batching and clips, so the show survives past episode three.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono label lp-eyebrow">How it works</span>
+        <h2>From this form to recording, in three steps.</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>Get the kit</h3>
+          <p>Fill in the short form. The Podcast Launch Kit lands in your inbox, and downloads here straight away.</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>Claim your taster</h3>
+          <p>We reach out to book your free 30-minute studio taster at a time that works for you.</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>Record for real</h3>
+          <p>Come in, record your first episode, and book more hours when you're ready. No membership required.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>Your first episode is one session away.</h2>
+        <p>Grab the free kit, claim your taster, and record something worth publishing. The room's ready when you are.</p>
+        <a href="#form" class="btn btn-gold">Get the free kit →</a>
+      </div>
+    </div>
+  </section>
+</LandingLayout>

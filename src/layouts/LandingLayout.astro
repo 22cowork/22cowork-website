@@ -7,8 +7,9 @@ export interface Props {
   description: string;
   slug: string;            // e.g. "day-pass"
   ogImg?: string;          // absolute path like /assets/hero.jpg
+  lang?: string;           // document language, "en" (default) or "pt"
 }
-const { title, description, slug, ogImg = "/assets/hero.jpg" } = Astro.props;
+const { title, description, slug, ogImg = "/assets/hero.jpg", lang = "en" } = Astro.props;
 
 const SITE = "https://www.22cowork.pt";
 const canonical = `${SITE}/${slug.replace(/^\//, "")}`;
@@ -16,7 +17,7 @@ const ogImage = `${SITE}${ogImg}`;
 ---
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang={lang}>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />

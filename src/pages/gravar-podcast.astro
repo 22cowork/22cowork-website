@@ -1,0 +1,171 @@
+---
+import LandingLayout from "../layouts/LandingLayout.astro";
+import reviews from "../data/reviews.json";
+---
+<LandingLayout
+  title="Gravar Podcast perto de Lisboa, Estúdio em Setúbal | 22cowork"
+  description="Estúdio de podcast à prova de som a 35 minutos de Lisboa, reservado à hora. Recebe o Kit para Lançar o teu Podcast grátis e marca a tua primeira sessão em Setúbal."
+  slug="gravar-podcast"
+  ogImg="/assets/podcast-studio.jpg"
+  lang="pt"
+>
+  <!-- HERO -->
+  <section class="lp-hero">
+    <div class="wrap">
+      <div class="grid">
+        <div>
+          <span class="mono label lp-eyebrow">Estúdio de podcast · Setúbal</span>
+          <h1>Grava um podcast que <em>as pessoas acabam.</em></h1>
+          <p class="sub">Um estúdio à prova de som com a luz, os microfones e o silêncio já tratados, a 35 minutos de Lisboa. Recebe o Kit para Lançar o teu Podcast grátis e marca a tua primeira sessão.</p>
+          <ul class="lp-ticks">
+            <li>Sala isolada e tratada acusticamente, sem eco, sem rua</li>
+            <li>Iluminada para vídeo, com microfones e setup prontos a gravar</li>
+            <li>Kit para Lançar o teu Podcast grátis, e uma sessão experimental de 30 minutos</li>
+            <li>Reserva à hora, sem ser membro, estacionamento grátis</li>
+          </ul>
+        </div>
+
+        <form class="lp-form" id="form" data-lead
+              data-success="Verifica o teu email, o Kit para Lançar o teu Podcast vai a caminho. ✓">
+          <input type="hidden" name="source" value="Podcast landing PT (gravar-podcast)" />
+          <input type="hidden" name="offer" value="Kit Podcast + sessão experimental grátis" />
+          <p class="fh">Recebe o Kit grátis para lançar o teu podcast</p>
+          <p class="fsub">A checklist, o equipamento e o plano da primeira temporada. Enviamos já.</p>
+          <div class="f2">
+            <div class="field"><label>Nome</label><input type="text" name="name" placeholder="O teu nome" required /></div>
+            <div class="field"><label>Telemóvel</label><input type="tel" name="phone" placeholder="+351 …" required /></div>
+          </div>
+          <div class="field"><label>Email</label><input type="email" name="email" placeholder="tu@email.com" required /></div>
+          <div class="field">
+            <label>O que vais gravar?</label>
+            <select name="interest" aria-label="O que vais gravar?">
+              <option>Podcast de entrevistas</option>
+              <option>Podcast a solo</option>
+              <option>Vídeo / YouTube</option>
+              <option>Cursos / conteúdo</option>
+              <option>Ainda não sei</option>
+            </select>
+          </div>
+          <label class="consent">
+            <input type="checkbox" name="consent" required />
+            <span>Aceito ser contactado pela 22cowork sobre o estúdio e as suas ofertas, e li a <a href="https://www.22cowork.pt/privacy" target="_blank" rel="noopener">Política de Privacidade</a>.</span>
+          </label>
+          <button type="submit" class="btn btn-gold">Enviem-me o kit →</button>
+          <p class="form-status"></p>
+          <div class="lp-download">
+            <a href="/guides/kit-lancamento-podcast.pdf" class="btn btn-gold" download>Descarregar o Kit do Podcast →</a>
+            <a href="/#reserve" class="dl-alt">Ou marca já a tua primeira sessão →</a>
+          </div>
+          <p class="form-note">Kit grátis · Sessão experimental grátis · Sem compromisso</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROVA -->
+  <div class="lp-proof">
+    <div class="wrap">
+      <div class="in">
+        <span class="stars">★★★★★</span>
+        <span class="txt">{reviews.rating} no Google · {reviews.count} avaliações</span>
+        <span class="txt">Estúdio isolado</span>
+        <span class="txt">Iluminado para vídeo</span>
+        <span class="txt">35 min de Lisboa</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- O QUE TENS -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono label lp-eyebrow">O que a sala te dá</span>
+        <h2>Um estúdio que faz uma coisa, bem feita.</h2>
+        <p>Sem quarto improvisado, sem eco, sem lutar com o setup. Entras, sentas-te e gravas algo que tens orgulho em publicar.</p>
+      </div>
+      <div class="ben-grid">
+        <div class="ben">
+          <span class="n">01</span>
+          <h3>Silêncio que se ouve</h3>
+          <p>Isolada e tratada acusticamente, sem rua, sem zumbido e sem eco por baixo da tua voz. A parte que microfone nenhum resolve por ti.</p>
+        </div>
+        <div class="ben">
+          <span class="n">02</span>
+          <h3>Clips que parecem bem</h3>
+          <p>Iluminação de estúdio pensada para vídeo, para o thumbnail e o short ganharem o clique em vez de serem ignorados.</p>
+        </div>
+        <div class="ben">
+          <span class="n">03</span>
+          <h3>Equipamento já montado</h3>
+          <p>Microfones, setup de gravação e uma mesa para uma conversa a sério. Traz o teu equipamento se preferires, há espaço e tomadas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- O KIT -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono label lp-eyebrow">Dentro do kit grátis</span>
+        <h2>O Kit para Lançar o teu Podcast.</h2>
+        <p>Um guia curto e direto para pôr um podcast de pé, de quem gere a sala onde os criadores gravam.</p>
+      </div>
+      <div class="ben-grid">
+        <div class="ben">
+          <span class="n">A</span>
+          <h3>A checklist antes de gravar</h3>
+          <p>Tudo o que deves resolver antes de carregar no gravar, para a primeira sessão não ser a pior.</p>
+        </div>
+        <div class="ben">
+          <span class="n">B</span>
+          <h3>Equipamento sem gastar demais</h3>
+          <p>O que importa mesmo para áudio e vídeo limpos, e o que podes ignorar no início.</p>
+        </div>
+        <div class="ben">
+          <span class="n">C</span>
+          <h3>O plano da primeira temporada</h3>
+          <p>Uma estrutura simples de episódios, gravação em lote e clips, para o podcast sobreviver ao terceiro episódio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono label lp-eyebrow">Como funciona</span>
+        <h2>Deste formulário à gravação, em três passos.</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>Recebe o kit</h3>
+          <p>Preenche o formulário curto. O kit chega ao teu email, e descarregas aqui de imediato.</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>Marca a experimental</h3>
+          <p>Entramos em contacto para marcar a tua sessão experimental de 30 minutos à hora que te der jeito.</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>Grava a sério</h3>
+          <p>Vens cá, gravas o primeiro episódio, e reservas mais horas quando quiseres. Sem seres membro.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>O teu primeiro episódio está a uma sessão de distância.</h2>
+        <p>Recebe o kit grátis, marca a experimental, e grava algo que vale a pena publicar. A sala está pronta quando tu estiveres.</p>
+        <a href="#form" class="btn btn-gold">Quero o kit grátis →</a>
+      </div>
+    </div>
+  </section>
+</LandingLayout>
